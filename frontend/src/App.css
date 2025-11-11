@@ -1,0 +1,259 @@
+/* App.css */
+
+/* Selectors Preset */
+
+.selector-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.selector-section .selector {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+}
+
+.selector-section .selector .selector-button {
+  width: 100%;
+  background-color: rgba(40, 40, 40, 255);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  border: rgba(80, 79, 80, 1) solid 1px;
+}
+
+.selector-section .selector button:hover {
+  background-color: rgba(59, 59, 59, 1);
+}
+
+.selector-section .selector .options-list {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  padding: 0.5rem;
+  background-color: rgba(36, 36, 36, 1);
+  z-index: 1;
+  cursor: pointer;
+
+  max-height: 400px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.selector-section .selector .options-list .option:hover {
+  background-color: rgba(73, 73, 73, 1);
+}
+
+.selector-section .execute-button {
+  width: 100%;
+  background-color: rgba(93, 93, 93, 1);
+  color: rgba(242, 242, 242, 1);
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  border: rgba(53, 52, 53, 1) solid 1px;
+}
+
+.selector-section .execute-button:hover {
+  background-color: rgba(110, 110, 110, 1);
+}
+
+/* Collapsible Preset */
+
+.collapsible-section {
+  width: 100%;
+}
+
+.collapsible-section .collapser-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.3rem;
+  background-color: rgba(71, 71, 71, 1);
+  padding: 0 0.5rem;
+  border-radius: 5px;
+}
+
+.collapsible-section .collapser-button div {
+  transition: all 0.3s ease-in-out;
+}
+
+.collapsible-section .collapser-button .collapsing-icon-false {
+  transform: rotate(0deg);
+}
+
+.collapsible-section .collapser-button .collapsing-icon-true {
+  transform: rotate(-90deg);
+}
+
+.collapsible-section .collapser-button .collapsing-icon-undefined {
+  transform: rotate(-90deg);
+}
+
+/* Radio Section */
+
+.radio-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.radio-section .radio-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.radio-section .radio-text svg {
+  height: 50px;
+  width: 50px;
+  width: 35%;
+  animation-name: radioColorAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-fill-mode: forwards;
+}
+
+@keyframes radioColorAnimation {
+  0% {
+    color: rgb(0, 132, 255, 1);
+  }
+  100% {
+    color: rgb(94, 172, 245, 1);
+  }
+}
+
+.radio-section .radio-text p {
+  text-align: center;
+}
+
+.radio-section .radio-button-list {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.radio-section .radio-button-list .radio-button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(71, 71, 71, 1);
+  border-radius: 0.1rem 0 0 0.1rem;
+  border: rgba(53, 52, 53, 1) solid 1px;
+}
+
+.radio-section .radio-button-list .radio-button-unselectable {
+  cursor: not-allowed;
+}
+
+.radio-section .radio-button-list .radio-button-true {
+  background-color: rgba(81, 121, 183, 1);
+}
+
+.radio-section .radio-button-list .radio-button:hover {
+  background-color: rgba(110, 110, 110, 1);
+}
+
+.radio-section .radio-button-list .radio-button-true:hover {
+  background-color: rgba(81, 121, 183, 1);
+}
+
+/* Menus */
+
+.config-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.config-list .config-item {
+  display: flex;
+  width: 100%;
+  padding: 0.5rem 0;
+  gap: 1rem;
+}
+
+.config-list .config-item span {
+  text-align: end;
+  width: 30%;
+}
+
+.config-list .config-item .menu-input {
+  width: 100%;
+  background-color: rgba(40, 40, 40, 255);
+  border: rgba(80, 79, 80, 1) solid 1px;
+  color: white;
+  padding: 0 0.3rem;
+}
+
+/* Buttons */
+
+.default-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.3rem;
+  background-color: rgba(71, 71, 71, 1);
+  padding: 0 0.5rem;
+  border-radius: 5px;
+}
+
+.default-button:hover {
+  background-color: rgba(110, 110, 110, 1);
+}
+
+.danger-button {
+  width: 100%;
+  background-color: rgba(97, 0, 0, 1);
+  color: rgba(242, 242, 242, 1);
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  border: rgba(53, 52, 53, 1) solid 1px;
+}
+
+.danger-button:hover {
+  background-color: rgb(168, 4, 4);
+}
+
+.warning-button {
+  width: 100%;
+  background-color: rgba(97, 52, 0, 1);
+  color: rgba(242, 242, 242, 1);
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  border: rgba(53, 52, 53, 1) solid 1px;
+}
+
+.warning-button:hover {
+  background-color: rgba(168, 113, 4, 1);
+}
+
+.confirm-button {
+  width: 100%;
+  background-color: rgba(13, 97, 0, 1);
+  color: rgba(242, 242, 242, 1);
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  border: rgba(53, 52, 53, 1) solid 1px;
+}
+
+.confirm-button:hover {
+  background-color: rgba(7, 168, 4, 1);
+}

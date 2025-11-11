@@ -1,0 +1,99 @@
+/* src/components/admin/SceneList.css */
+
+.title-section {
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.title-section h3 {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.title-section .create-scene-button {
+  background-color: #232522;
+  color: rgba(255, 255, 255, 1);
+  padding: 0.7rem;
+  font-size: 1rem;
+  font-weight: bold;
+  width: 75px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.scene-container {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+}
+
+.scene-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: sans-serif;
+  color: #333;
+  table-layout: fixed;
+}
+
+.scene-table th {
+  padding: 10px 15px;
+  text-align: left;
+  background-color: #f8f8f8;
+  font-weight: 600;
+  color: #555;
+}
+
+.scene-table td {
+  padding: 10px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.scene-table .scene-name-column,
+.scene-table .scene-model-column,
+.scene-table .scene-hdri-column,
+.scene-table .scene-last_updated-column,
+.scene-table .scene-created_at-column {
+  cursor: pointer;
+}
+
+.scene-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.scene-table * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scene-table .scene-name-column {
+  width: 15%;
+  font-weight: 900;
+}
+
+.scene-table .scene-model-column {
+  width: 25%;
+}
+
+.scene-table .scene-hdri-column {
+  width: 20%;
+}
+
+.scene-table .scene-last_updated-column,
+.scene-table .scene-created_at-column {
+  width: 15%;
+}
+
+.scene-table .scene-action-column {
+  width: 5%;
+  color: red;
+}

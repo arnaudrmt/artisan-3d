@@ -1,0 +1,13 @@
+/* src/components/admin/AdminContent.css */
+
+.admin-content {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.admin-content h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+}
